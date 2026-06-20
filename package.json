@@ -1,0 +1,13 @@
+{
+  "name": "shopez",
+  "version": "1.0.0",
+  "description": "ShopEZ Full-Stack MERN E-Commerce Application",
+  "scripts": {
+    "server": "cd backend && npm run server",
+    "client": "cd frontend && npm start",
+    "seed": "cd backend && node seed.js",
+    "install-all": "cd backend && npm install && cd ../frontend && npm install --legacy-peer-deps"
+  },
+  "author": "ShopEZ Team",
+  "license": "MIT"
+}
